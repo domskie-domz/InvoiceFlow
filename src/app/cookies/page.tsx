@@ -1,0 +1,2 @@
+import Legal from "@/components/legal";
+export default function Page() { return <Legal title="Cookie Policy" sections={[["Essential storage", "Session and, in demo mode, local-storage persistence of your workspace in your browser."], ["Analytics", "No third-party analytics cookies are set by default in this codebase."], ["Control", "Clear site data in your browser to remove local demo data; this deletes demo records."]]} />; }
