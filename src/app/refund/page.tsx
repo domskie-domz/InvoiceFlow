@@ -1,0 +1,2 @@
+import Legal from "@/components/legal";
+export default function Page() { return <Legal title="Refund & Cancellation Policy" sections={[["Cancellation", "Cancel anytime via the Stripe Customer Portal; access continues to period end."], ["Refunds", "Refund eligibility is determined case-by-case and applicable law; configure final policy with legal review before launch."], ["Failed payments", "Stripe retries and dunning apply; access may be restricted after grace periods you configure in Stripe."]]} />; }
