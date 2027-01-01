@@ -1,7 +1,36 @@
 # InvoiceFlow
 
 **Create invoices. Track payments. Get paid faster.**
-Invoice creation, client management, payment tracking and automated payment reminders for freelancers, contractors, agencies and small businesses.
+Invoice creation, client management, payment tracking and automated payment reminders for freelancers, contractors, agencies and small businesses — a focused, affordable alternative to bloated invoicing subscriptions.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black.svg)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue.svg)](https://www.typescriptlang.org)
+[![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-green.svg)](https://supabase.com)
+[![Stripe](https://img.shields.io/badge/Stripe-Checkout%20%2B%20Portal-purple.svg)](https://stripe.com)
+[![CI](https://github.com/domskie-domz/InvoiceFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/domskie-domz/InvoiceFlow/actions)
+
+## Why InvoiceFlow?
+
+Freelancers don't need a $30/month accounting suite to send an invoice and get reminded to chase payment. InvoiceFlow does the core loop well:
+
+**Invoice → track → remind → get paid** — with honest demo mode, real Stripe/Supabase/Resend wiring, and pricing plans (Free / Starter $5 / Pro $12) that don't punish small earners.
+
+## Highlights
+
+- 🧾 Invoices with line items, discount/tax math, 3 PDF templates, unique numbering
+- 👥 Client management with history, outstanding and received totals
+- 💸 Full + partial payment tracking (manual payments labelled unverified; Stripe verified via webhook)
+- ⏰ Automated payment reminders (−3d / due / +3d / +7d + custom) via Resend + cron
+- 📊 Reports: received vs invoiced, outstanding/overdue, CSV export
+- 🔐 Supabase schema with row-level security, plan-limit triggers, server-side totals
+- 🧪 Unit tests, typecheck, lint and CI on every push
+
+> **Status:** working app in clearly-labelled demo mode (localStorage) with production routes ready. Wiring every screen to Supabase tables is the remaining step before multi-device launch — see the honesty note below. No fake metrics, no pretend integrations.
+
+## Related project
+
+- [ClipProof](https://github.com/domskie-domz/ClipProof) — proof & payout tracking for clippers/creators, by the same author.
 
 ## Run locally (demo mode — no credentials needed)
 
