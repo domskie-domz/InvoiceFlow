@@ -31,6 +31,7 @@ Freelancers don't need a $30/month accounting suite to send an invoice and get r
 ## Related project
 
 - [ClipProof](https://github.com/domskie-domz/ClipProof) — proof & payout tracking for clippers/creators, by the same author.
+- [ShadePath](https://github.com/domskie-domz/ShadePath) — shaded walking routes with Gemini heat-safety explanations.
 
 ## Run locally (demo mode — no credentials needed)
 
@@ -99,3 +100,6 @@ supabase/migrations/0001_init.sql   schema + RLS + plan-limit triggers
 ## License
 
 MIT — see [LICENSE](LICENSE). Contributions welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Status update (2027-01-02)
+Demo-mode app + Supabase schema/RLS ready; CI green. Next: Dominic completes Stripe signup/verification, then Resend + Vercel setup, then swap UI data layer from localStorage demo store to Supabase tables before multi-device launch.
